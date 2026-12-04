@@ -114,8 +114,8 @@ modules:
         --prefix=${FLATPAK_DEST} "safeeyes" --no-build-isolation
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/24/52/903028d712a37fc9c56f4bc010f3a9ccd41bb5d6b3a523b93bcf8720c45f/safeeyes-3.6.3-py3-none-any.whl
-        sha256: 0757d19d30f7b70c4ee2836d33a5cf2feb0f71c22b73c818f3f93e59aadddaa7
+        url: https://files.pythonhosted.org/packages/2c/54/fc1cf5a30dc2e483cceffc1f8024b378b9bf847b7e91a0d1fbcb491f158c/safeeyes-3.7.0-py3-none-any.whl
+        sha256: 68e7ffbbd5ac7041950cef1e28688c0fab50f9fad001a2a590808e8c2d941df4
         x-checker-data:
           name: safeeyes
           packagetype: bdist_wheel
