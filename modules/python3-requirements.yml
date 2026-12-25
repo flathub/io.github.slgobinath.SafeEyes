@@ -27,8 +27,8 @@ modules:
         --prefix=${FLATPAK_DEST} "croniter" --no-build-isolation
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/4c/89/10f9987ebdef47dbe9db94e9c00dcbd91a6ff1aa46ad58bee5b50fa454c9/croniter-7.0.0-py3-none-any.whl
-        sha256: 92090bce3cef195a037a46b78430c4cdd6250e90671d9d7dcd9e486147daaca4
+        url: https://files.pythonhosted.org/packages/2f/a4/0762e60c2ea29bb5bc1e10aad800c3d9c025c9456ccf26e3e7303c966ce2/croniter-8.0.1-py3-none-any.whl
+        sha256: cabb366b6f8b60d6951de25c0acfc66bb77055c38118de652f34d8c2093c6ae6
         x-checker-data:
           name: croniter
           packagetype: bdist_wheel
@@ -114,8 +114,8 @@ modules:
         --prefix=${FLATPAK_DEST} "safeeyes" --no-build-isolation
     sources:
       - type: file
-        url: https://files.pythonhosted.org/packages/2c/54/fc1cf5a30dc2e483cceffc1f8024b378b9bf847b7e91a0d1fbcb491f158c/safeeyes-3.7.0-py3-none-any.whl
-        sha256: 68e7ffbbd5ac7041950cef1e28688c0fab50f9fad001a2a590808e8c2d941df4
+        url: https://files.pythonhosted.org/packages/e7/04/b3d3e677ac2d50bba430a378b91aee4da285e23694be07e475278f4947c4/safeeyes-3.7.1-py3-none-any.whl
+        sha256: 8a4bf81a51e2ac0960aaf4e09b68f6293938c38f5129b21756ee1918a4301382
         x-checker-data:
           name: safeeyes
           packagetype: bdist_wheel
