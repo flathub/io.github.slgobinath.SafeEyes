@@ -19,6 +19,7 @@ finish-args:
   - "--talk-name=org.gnome.ScreenSaver" # for screensaver plugin (gnome)
   - "--talk-name=org.freedesktop.ScreenSaver" # for screensaver plugin (kde)
   - "--system-talk-name=org.freedesktop.login1" # for swayidle and detecting system suspend
+  - "--env=NOTIFY_IGNORE_PORTAL=1" # otherwise the portal deletes the resident notification on mobile
 
 cleanup:
   - /cache
